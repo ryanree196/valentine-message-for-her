@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Valentine ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            font-family: Arial, sans-serif;
+        }
+
+        .card {
+            background: white;
+            padding: 35px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            max-width: 400px;
+        }
+
+        h2 {
+            color: #e63946;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: #e63946;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #d62828;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Hi my favorite person ❤️</h2>
+    <p>
+        You bring warmth, laughter, and happiness into my life in ways I didn’t expect.
+        I’d love to celebrate love with you this Valentine’s Day.
+        <br><br>
+        <strong>Will you be my Valentine? 🌷</strong>
+    </p>
+    <button onclick="answer()">Yes 💖</button>
+</div>
+
+<script>
+    function answer() {
+        document.body.innerHTML = `
+            <div style="
+                height:100vh;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                background:#ffccd5;
+                font-family:Arial;
+                text-align:center;">
+                <h1>She said YES 💕🌹</h1>
+            </div>
+        `;
+    }
+</script>
+
+</body>
+</html>
